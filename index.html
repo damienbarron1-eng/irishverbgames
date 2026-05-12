@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Irish Verb Football</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="scorebar" aria-label="Game score">
+        <div>
+          <p class="label">Round</p>
+          <p id="round">1 / 10</p>
+        </div>
+        <div>
+          <p class="label">Score</p>
+          <p><span id="score">0</span> goals</p>
+        </div>
+        <div>
+          <p class="label">Streak</p>
+          <p><span id="streak">0</span> in a row</p>
+        </div>
+        <button id="restart" type="button" title="Restart game" aria-label="Restart game">↻</button>
+      </section>
+
+      <section class="pitch" aria-label="Penalty area">
+        <div class="crowd" aria-hidden="true"></div>
+        <div class="goal" aria-hidden="true">
+          <div id="keeper" class="keeper"></div>
+        </div>
+        <div id="ball" class="ball" aria-hidden="true"></div>
+        <div id="feedback" class="feedback" aria-live="polite">Pick your shot.</div>
+      </section>
+
+      <section class="challenge" aria-label="Verb challenge">
+        <div class="prompt">
+          <p id="tense" class="tense">Past tense</p>
+          <h1 id="question">Translate: I cleaned</h1>
+          <p id="hint">Choose the best Irish verb form.</p>
+        </div>
+        <div id="answers" class="answers"></div>
+      </section>
+
+      <section id="summary" class="summary" hidden>
+        <h2>Full Time</h2>
+        <p id="summaryText"></p>
+        <button id="playAgain" type="button">Play again</button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

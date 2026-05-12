@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Boss Level: Na Briathra</title>
+    <link rel="stylesheet" href="boss.css">
+  </head>
+  <body>
+    <main class="fighter-app">
+      <section class="hud" aria-label="Fight status">
+        <div class="fighter-card">
+          <div class="name-row">
+            <span>Gael Champ</span>
+            <strong id="playerHpText">100</strong>
+          </div>
+          <div class="meter" aria-label="Player energy">
+            <div id="playerHp" class="meter-fill player-fill"></div>
+          </div>
+        </div>
+
+        <div class="round-clock">
+          <p>Boss Level</p>
+          <strong id="timer">10</strong>
+        </div>
+
+        <div class="fighter-card boss-card">
+          <div class="name-row">
+            <span>An Boss Briathra</span>
+            <strong id="bossHpText">100</strong>
+          </div>
+          <div class="meter" aria-label="Boss energy">
+            <div id="bossHp" class="meter-fill boss-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="arena" aria-label="Arcade fight arena">
+        <div class="sunset" aria-hidden="true"></div>
+        <div class="scanlines" aria-hidden="true"></div>
+        <div class="fighter player" id="player" aria-hidden="true">
+          <div class="head"></div>
+          <div class="body"></div>
+          <div class="arm left"></div>
+          <div class="arm right"></div>
+          <div class="leg left"></div>
+          <div class="leg right"></div>
+        </div>
+        <div id="hitBurst" class="hit-burst" aria-hidden="true">POW</div>
+        <div class="fighter boss" id="boss" aria-hidden="true">
+          <div class="head"></div>
+          <div class="body"></div>
+          <div class="arm left"></div>
+          <div class="arm right"></div>
+          <div class="leg left"></div>
+          <div class="leg right"></div>
+        </div>
+        <div class="floor" aria-hidden="true"></div>
+        <p id="fightText" class="fight-text" aria-live="polite">Round 1. Fight!</p>
+      </section>
+
+      <section class="question-panel" aria-label="Verb challenge">
+        <div class="question-copy">
+          <p id="tenseTag" class="tag">Past tense</p>
+          <h1 id="questionText">Translate: I cleaned</h1>
+          <p id="hintText">Glan = to clean</p>
+        </div>
+        <div id="answers" class="answer-grid"></div>
+      </section>
+
+      <section id="resultModal" class="result-modal" hidden>
+        <div>
+          <p class="tag">Game Over</p>
+          <h2 id="resultTitle">You win!</h2>
+          <p id="resultText"></p>
+          <button id="restart" type="button">Fight again</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="boss.js"></script>
+  </body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ending Ninja</title>
+    <link rel="stylesheet" href="ending-ninja.css">
+  </head>
+  <body>
+    <main class="ninja-app">
+      <section class="topbar" aria-label="Game status">
+        <div>
+          <p class="label">Time</p>
+          <strong><span id="time">30</span>s</strong>
+        </div>
+        <div>
+          <p class="label">Score</p>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <p class="label">Streak</p>
+          <strong id="streak">0</strong>
+        </div>
+        <button id="restart" type="button" title="Restart" aria-label="Restart">↻</button>
+      </section>
+
+      <section class="dojo" aria-label="Ending Ninja challenge">
+        <div class="moon" aria-hidden="true"></div>
+        <div class="bamboo bamboo-left" aria-hidden="true"></div>
+        <div class="bamboo bamboo-right" aria-hidden="true"></div>
+        <div class="ninja" aria-hidden="true">
+          <div class="ninja-head"></div>
+          <div class="ninja-scarf"></div>
+          <div class="ninja-body"></div>
+          <div class="sword"></div>
+        </div>
+
+        <div class="prompt-card">
+          <p id="tense" class="tense">Gach Lá</p>
+          <h1 id="sentence">Dún__ an doras gach lá.</h1>
+          <div class="root-row">
+            <span>Root verb</span>
+            <strong id="root">Dún</strong>
+          </div>
+          <p id="meaning">I close the door every day.</p>
+        </div>
+
+        <div id="feedback" class="feedback" aria-live="polite">Choose the ending.</div>
+      </section>
+
+      <section class="ending-zone" aria-label="Choose an ending">
+        <div id="answers" class="ending-grid"></div>
+      </section>
+
+      <section id="result" class="result" hidden>
+        <div>
+          <p class="tense">Time Up</p>
+          <h2 id="resultTitle">Ninja score</h2>
+          <p id="resultText"></p>
+          <button id="playAgain" type="button">Play again</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="ending-ninja.js"></script>
+  </body>
+</html>
